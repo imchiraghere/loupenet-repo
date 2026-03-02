@@ -1,0 +1,221 @@
+(node:4084646) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4084646) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+(node:4084892) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4084892) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:4085176) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4085176) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:4097518) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4097518) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:4098174) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4098174) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:4115815) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4115815) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:4118788) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4118788) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:4141588) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4141588) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m [500] username is not defined 
+[31m[ERROR][0m [500] username is not defined 
+(node:4141726) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4141726) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m [500] username is not defined 
+[31m[ERROR][0m [500] username is not defined 
+(node:4168426) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4168426) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+(node:4168626) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:4168626) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+(node:72306) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:72306) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:129851) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:129851) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:130293) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:130293) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:130755) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:130755) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:131165) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:131165) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:131700) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:131700) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:132506) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:132506) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:133362) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:133362) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:133699) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:133699) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:134055) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:134055) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:134635) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:134635) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:136142) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:136142) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:136528) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:136528) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:142289) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:142289) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[31m[ERROR][0m Server Error: querySrv ENOTFOUND _mongodb._tcp.1111
+(node:148449) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:148449) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:148689) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:148689) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:149309) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:149309) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:150235) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:150235) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m [401] User not found! 
+[31m[ERROR][0m [401] User not found! 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+[31m[ERROR][0m [500] Cannot read properties of undefined (reading 'slice') 
+(node:481121) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:481121) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m [401] Invalid refresh token 
+(node:722739) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:722739) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:2493895) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2493895) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:2944770) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2944770) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(node:431145) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:431145) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+[31m[ERROR][0m [401] No token provided 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m [400] You cannot follow yourself 
+[31m[ERROR][0m [400] You cannot follow yourself 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+[31m[ERROR][0m [401] Invalid refresh token 
+[31m[ERROR][0m [401] User not found! 
+[31m[ERROR][0m [401] User not found! 
+[31m[ERROR][0m [409] Email already exists 
+[31m[ERROR][0m Auth Middleware Error: Invalid or expired access token
+[31m[ERROR][0m [401] Invalid or expired access token 
+(node:2039222) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:2039222) [MONGOOSE] Warning: Duplicate schema index on {"referral.code":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.

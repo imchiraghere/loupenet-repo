@@ -1,0 +1,462 @@
+[2026-02-26T12:02:41.851Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:02:41.853Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:02:43.863Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:02:43.864Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:02:47.365Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:02:47.367Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:02:49.376Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:02:49.377Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:02:53.386Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:02:55.801Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:02:55.803Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:02:57.811Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:02:57.812Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:03:01.821Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:06:10.205Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:06:10.221Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:06:10.232Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:06:15.014Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:06:20.305Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:06:20.320Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:06:20.330Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:06:21.524Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:06:22.824Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:06:24.089Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:06:25.283Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:06:26.405Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:08:45.023Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:08:49.996Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:08:50.011Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:08:50.022Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:08:59.567Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:09:01.549Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:09:31.736Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:09:31.758Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:09:31.775Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:09:32.182Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=49.43.161.246 origin=none 
+[2026-02-26T12:09:32.188Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:16:33.101Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:16:33.118Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:16:33.131Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:16:33.182Z] [ERROR] [500] username is not defined 
+[2026-02-26T12:16:33.497Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:16:33.501Z] [ERROR] [500] username is not defined 
+[2026-02-26T12:16:36.555Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:16:36.568Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:16:36.583Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:16:36.605Z] [ERROR] [500] username is not defined 
+[2026-02-26T12:16:37.647Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:16:37.651Z] [ERROR] [500] username is not defined 
+[2026-02-26T12:17:45.051Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:21:48.741Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:21:48.756Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:21:48.788Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:21:49.110Z] [ERROR] [500] Cannot read properties of undefined (reading 'slice') 
+[2026-02-26T12:21:49.502Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:21:49.508Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:21:52.189Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:21:52.202Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:21:52.216Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:21:52.526Z] [ERROR] [500] Cannot read properties of undefined (reading 'slice') 
+[2026-02-26T12:21:53.117Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:21:53.283Z] [ERROR] [500] Cannot read properties of undefined (reading 'slice') 
+[2026-02-26T12:21:54.231Z] [INFO] Incoming request: method=POST path=/api/auth/signup ip=49.43.161.246 origin=none 
+[2026-02-26T12:21:54.396Z] [ERROR] [500] Cannot read properties of undefined (reading 'slice') 
+[2026-02-26T12:22:40.903Z] [INFO] Incoming request: method=POST path=/api/social-login/auth/exchange ip=49.43.161.246 origin=none 
+[2026-02-26T12:22:41.415Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:22:41.424Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:24:29.870Z] [INFO] Incoming request: method=PUT path=/api/users/profile/setup ip=49.43.161.246 origin=none 
+[2026-02-26T12:24:30.104Z] [INFO] Incoming request: method=GET path=/api/pricingplans ip=49.43.161.246 origin=none 
+[2026-02-26T12:24:32.996Z] [INFO] Incoming request: method=GET path=/ ip=34.45.116.123 origin=none 
+[2026-02-26T12:24:35.005Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:25:16.854Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:25:16.888Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:25:16.904Z] [INFO] Incoming request: method=GET path=/ ip=136.112.160.150 origin=none 
+[2026-02-26T12:25:55.735Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:25:56.046Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:25:56.050Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:02.577Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:02.586Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a03b1080ab1d07b61b1d86 ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:02.597Z] [INFO] Incoming request: method=GET path=/api/reels ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:06.022Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:16.044Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:26.032Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:35.697Z] [INFO] Incoming request: method=PUT path=/api/users/profileupdate ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:36.048Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:36.313Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:36.411Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:45.875Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:46.101Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:47.509Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:48.597Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:50.306Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:52.273Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:52.278Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:26:56.130Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:06.755Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:09.236Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:09.239Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:15.622Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a03b1080ab1d07b61b1d86 ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:15.627Z] [INFO] Incoming request: method=GET path=/api/reels ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:15.631Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:17.013Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:17.017Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:19.206Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:29.261Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:39.222Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:49.212Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:50.237Z] [INFO] Incoming request: method=GET path=/uploads/users/69a03b1080ab1d07b61b1d86/2026/02/26/avatar/1772108795714-profile-1772108795431.jpg ip=49.43.161.246 origin=none 
+[2026-02-26T12:27:59.219Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:09.676Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:12.224Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:12.228Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:22.286Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a03b1080ab1d07b61b1d86 ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:22.288Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:22.290Z] [INFO] Incoming request: method=GET path=/api/reels ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:22.296Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:32.305Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:42.300Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:52.300Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:52.896Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:55.572Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:28:55.575Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:01.757Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:04.409Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:04.412Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:14.386Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:17.249Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:19.924Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:19.927Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:29.903Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:39.911Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:49.941Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:29:59.918Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:30:09.917Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:30:19.923Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:30:29.925Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:30:39.918Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:30:49.918Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:30:59.950Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:31:09.920Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:31:19.925Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:31:25.004Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:31:32.134Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:32.136Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:31:34.145Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:34.146Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:31:38.156Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:42.250Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:42.252Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:31:44.261Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:44.261Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:31:48.272Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:54.222Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:54.224Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:31:56.233Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:31:56.234Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:32:00.244Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:02.644Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:02.645Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:32:04.655Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:04.655Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:32:08.665Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:11.105Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:11.107Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:32:13.116Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:13.117Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:32:17.125Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:19.829Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:19.831Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:32:21.841Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:21.842Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:32:25.850Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:39.688Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:39.690Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:32:41.701Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:41.702Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:32:45.712Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:48.156Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:48.158Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:32:50.169Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:50.170Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:32:54.178Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:56.565Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:56.567Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:32:58.577Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:32:58.577Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:33:02.586Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:04.944Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:04.945Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:33:06.080Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:33:06.955Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:06.956Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:33:08.148Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:33:08.151Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:33:10.965Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:22.913Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:22.915Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:33:24.924Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:24.925Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:33:28.945Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:31.340Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:31.341Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:33:33.352Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:33:33.353Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:33:37.362Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:34:27.367Z] [ERROR] MongoDB Connection Error (attempt 1): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:34:27.369Z] [INFO] Retrying MongoDB connection in 2000ms... 
+[2026-02-26T12:34:29.378Z] [ERROR] MongoDB Connection Error (attempt 2): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:34:29.379Z] [INFO] Retrying MongoDB connection in 4000ms... 
+[2026-02-26T12:34:33.388Z] [ERROR] MongoDB Connection Error (attempt 3): querySrv ENOTFOUND _mongodb._tcp.1111 
+[2026-02-26T12:36:28.337Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:36:28.351Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:36:28.361Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:36:30.037Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:36:30.041Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:36:34.234Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:36:34.248Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:36:34.264Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:36:49.206Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:36:49.223Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:36:49.235Z] [INFO] Incoming request: method=GET path=/ ip=49.43.161.246 origin=none 
+[2026-02-26T12:36:55.008Z] [INFO] Received SIGTERM. Shutting down... 
+[2026-02-26T12:37:06.582Z] [INFO] MongoDB Connected Successfully 
+[2026-02-26T12:37:06.598Z] [SUCCESS] 🚀 Server running on http://localhost:5001 in production mode 
+[2026-02-26T12:37:06.609Z] [INFO] Incoming request: method=GET path=/api/users/current ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:06.928Z] [INFO] Incoming request: method=GET path=/uploads/users/69a03b1080ab1d07b61b1d86/2026/02/26/avatar/1772108795714-profile-1772108795431.jpg ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:06.938Z] [INFO] Incoming request: method=GET path=/uploads/users/69a03b1080ab1d07b61b1d86/2026/02/26/avatar/1772108795714-profile-1772108795431.jpg ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:07.040Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:07.050Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:11.713Z] [INFO] Incoming request: method=GET path=/uploads/users/69a03b1080ab1d07b61b1d86/2026/02/26/avatar/1772108795714-profile-1772108795431.jpg ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:11.730Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a03b1080ab1d07b61b1d86 ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:11.736Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:11.743Z] [INFO] Incoming request: method=GET path=/api/reels ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:12.982Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:12.989Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:17.020Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:40.260Z] [INFO] Incoming request: method=POST path=/api/auth/login ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:40.290Z] [ERROR] [401] User not found! 
+[2026-02-26T12:37:42.637Z] [INFO] Incoming request: method=POST path=/api/auth/login ip=49.43.161.246 origin=none 
+[2026-02-26T12:37:42.646Z] [ERROR] [401] User not found! 
+[2026-02-26T12:38:21.910Z] [INFO] Incoming request: method=GET path=/ ip=31.97.153.61 origin=none 
+[2026-02-26T12:38:42.273Z] [INFO] Incoming request: method=POST path=/api/social-login/auth/exchange ip=49.43.161.246 origin=none 
+[2026-02-26T12:38:42.927Z] [INFO] Incoming request: method=GET path=/uploads/users/69a03b1080ab1d07b61b1d86/2026/02/26/avatar/1772108795714-profile-1772108795431.jpg ip=49.43.161.246 origin=none 
+[2026-02-26T12:38:42.929Z] [INFO] Incoming request: method=GET path=/uploads/users/69a03b1080ab1d07b61b1d86/2026/02/26/avatar/1772108795714-profile-1772108795431.jpg ip=49.43.161.246 origin=none 
+[2026-02-26T12:38:43.011Z] [INFO] Incoming request: method=GET path=/api/stories ip=49.43.161.246 origin=none 
+[2026-02-26T12:38:43.015Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=49.43.161.246 origin=none 
+[2026-02-26T12:58:29.305Z] [INFO] Incoming request: method=GET path=/ ip=44.248.206.10 origin=none 
+[2026-02-26T12:58:30.076Z] [INFO] Incoming request: method=GET path=/ ip=44.248.206.10 origin=none 
+[2026-02-26T12:58:30.850Z] [INFO] Incoming request: method=GET path=/ ip=44.248.206.10 origin=none 
+[2026-02-26T12:58:38.342Z] [INFO] Incoming request: method=GET path=/ ip=44.248.206.10 origin=none 
+[2026-02-26T13:43:19.993Z] [INFO] Incoming request: method=GET path=/ ip=104.164.126.109 origin=none 
+[2026-02-26T13:44:11.231Z] [INFO] Incoming request: method=GET path=/ ip=103.4.250.152 origin=none 
+[2026-02-26T13:44:24.313Z] [INFO] Incoming request: method=GET path=/ ip=103.4.250.152 origin=none 
+[2026-02-26T13:45:12.176Z] [INFO] Incoming request: method=GET path=/ ip=103.4.250.102 origin=none 
+[2026-02-26T13:45:12.343Z] [INFO] Incoming request: method=GET path=/ ip=103.4.250.137 origin=none 
+[2026-02-26T13:45:31.360Z] [INFO] Incoming request: method=GET path=/ ip=103.4.250.102 origin=none 
+[2026-02-26T13:45:35.081Z] [INFO] Incoming request: method=GET path=/https%3A/fonts.googleapis.com/css2%3Ffamily%3DInter%3Awght%40400%3B500%3B600%3B700%26display%3Dswap ip=103.4.250.102 origin=none 
+[2026-02-26T13:49:07.041Z] [INFO] Incoming request: method=GET path=/ ip=34.87.1.44 origin=none 
+[2026-02-26T13:49:08.051Z] [INFO] Incoming request: method=GET path=/wordpress/ ip=34.87.1.44 origin=none 
+[2026-02-26T13:50:52.406Z] [INFO] Incoming request: method=GET path=/ ip=144.217.163.247 origin=none 
+[2026-02-26T13:50:52.420Z] [INFO] Incoming request: method=GET path=/ ip=144.217.163.247 origin=none 
+[2026-02-26T14:11:34.418Z] [INFO] Incoming request: method=GET path=/ ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:35.953Z] [INFO] Incoming request: method=GET path=/ ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:36.471Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:37.234Z] [INFO] Incoming request: method=GET path=/ ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:37.867Z] [INFO] Incoming request: method=HEAD path=/favicon.ico ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:51.813Z] [INFO] Incoming request: method=GET path=/ ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:53.372Z] [INFO] Incoming request: method=GET path=/ ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:53.676Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:54.128Z] [INFO] Incoming request: method=GET path=/ ip=34.248.137.227 origin=none 
+[2026-02-26T14:11:54.740Z] [INFO] Incoming request: method=HEAD path=/favicon.ico ip=34.248.137.227 origin=none 
+[2026-02-26T16:23:04.276Z] [INFO] Incoming request: method=GET path=/ ip=157.143.20.242 origin=none 
+[2026-02-26T16:23:06.317Z] [INFO] Incoming request: method=GET path=/css/support_parent.css ip=157.143.20.242 origin=none 
+[2026-02-26T16:23:06.504Z] [INFO] Incoming request: method=GET path=/js/lkk_ch.js ip=157.143.20.242 origin=none 
+[2026-02-26T16:23:06.696Z] [INFO] Incoming request: method=GET path=/js/twint_ch.js ip=157.143.20.242 origin=none 
+[2026-02-26T17:48:21.978Z] [INFO] Incoming request: method=GET path=/ ip=23.27.145.130 origin=none 
+[2026-02-26T18:09:18.110Z] [INFO] Incoming request: method=GET path=/ ip=44.196.121.158 origin=none 
+[2026-02-26T18:20:29.976Z] [INFO] Incoming request: method=GET path=/ ip=34.200.73.58 origin=none 
+[2026-02-26T18:35:48.259Z] [INFO] Incoming request: method=GET path=/ ip=44.196.121.158 origin=none 
+[2026-02-26T18:35:48.563Z] [INFO] Incoming request: method=GET path=/ ip=44.196.121.158 origin=none 
+[2026-02-26T18:39:01.396Z] [INFO] Incoming request: method=GET path=/ ip=149.57.180.8 origin=none 
+[2026-02-26T18:52:01.961Z] [INFO] Incoming request: method=GET path=/ ip=44.196.121.158 origin=none 
+[2026-02-26T18:52:02.040Z] [INFO] Incoming request: method=GET path=/ ip=44.196.121.158 origin=none 
+[2026-02-26T19:01:34.295Z] [INFO] Incoming request: method=GET path=/ ip=23.27.145.191 origin=none 
+[2026-02-26T19:03:37.949Z] [INFO] Incoming request: method=GET path=/ ip=52.32.52.146 origin=none 
+[2026-02-26T19:03:38.519Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=52.32.52.146 origin=none 
+[2026-02-26T19:03:42.754Z] [INFO] Incoming request: method=GET path=/ ip=52.32.52.146 origin=none 
+[2026-02-26T19:03:43.175Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=52.32.52.146 origin=none 
+[2026-02-26T19:09:16.085Z] [INFO] Incoming request: method=GET path=/ ip=44.250.39.135 origin=none 
+[2026-02-26T19:09:16.965Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=44.250.39.135 origin=none 
+[2026-02-26T19:09:21.647Z] [INFO] Incoming request: method=GET path=/ ip=44.250.39.135 origin=none 
+[2026-02-26T19:09:22.288Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=44.250.39.135 origin=none 
+[2026-02-26T19:09:52.048Z] [INFO] Incoming request: method=GET path=/ ip=35.88.81.249 origin=none 
+[2026-02-26T19:09:52.589Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=35.88.81.249 origin=none 
+[2026-02-26T19:09:57.651Z] [INFO] Incoming request: method=GET path=/ ip=35.88.81.249 origin=none 
+[2026-02-26T19:09:58.354Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=35.88.81.249 origin=none 
+[2026-02-26T19:53:29.385Z] [INFO] Incoming request: method=GET path=/ ip=44.247.15.181 origin=none 
+[2026-02-26T19:53:29.761Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=44.247.15.181 origin=none 
+[2026-02-26T19:53:32.492Z] [INFO] Incoming request: method=GET path=/ ip=44.247.15.181 origin=none 
+[2026-02-26T19:53:32.891Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=44.247.15.181 origin=none 
+[2026-02-26T19:54:13.263Z] [INFO] Incoming request: method=GET path=/ ip=52.12.95.123 origin=none 
+[2026-02-26T19:54:13.853Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=52.12.95.123 origin=none 
+[2026-02-26T19:54:17.707Z] [INFO] Incoming request: method=GET path=/ ip=52.12.95.123 origin=none 
+[2026-02-26T19:54:18.304Z] [INFO] Incoming request: method=GET path=/favicon.ico ip=52.12.95.123 origin=none 
+[2026-02-26T20:01:39.409Z] [INFO] Incoming request: method=GET path=/ ip=157.143.20.242 origin=none 
+[2026-02-26T20:01:39.587Z] [INFO] Incoming request: method=GET path=/css/support_parent.css ip=157.143.20.242 origin=none 
+[2026-02-26T20:01:39.766Z] [INFO] Incoming request: method=GET path=/js/lkk_ch.js ip=157.143.20.242 origin=none 
+[2026-02-26T20:01:39.941Z] [INFO] Incoming request: method=GET path=/js/twint_ch.js ip=157.143.20.242 origin=none 
+[2026-02-26T20:23:22.820Z] [INFO] Incoming request: method=GET path=/ ip=205.169.39.45 origin=none 
+[2026-02-26T21:26:31.474Z] [INFO] Incoming request: method=POST path=/api/social-login/auth/exchange ip=108.6.254.138 origin=none 
+[2026-02-26T21:26:31.942Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:26:31.946Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:00.119Z] [INFO] Incoming request: method=PUT path=/api/users/profile/setup ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:00.497Z] [INFO] Incoming request: method=GET path=/api/pricingplans ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:07.732Z] [INFO] Incoming request: method=GET path=/api/users/current ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:08.060Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141220144-profile-1772141219957.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:08.062Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141220144-profile-1772141219957.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:08.091Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:08.093Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:10.812Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141220144-profile-1772141219957.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:10.841Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:10.844Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a0ba87f14e443d155cd998 ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:10.847Z] [INFO] Incoming request: method=GET path=/api/reels ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:13.206Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:13.209Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:18.112Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:28.091Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:38.086Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:38.211Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:38.215Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:41.604Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141220144-profile-1772141219957.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:48.091Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:27:58.096Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:28:08.094Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:28:55.248Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:29:04.271Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:29:14.266Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:29:24.297Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:29:34.305Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:29:44.298Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:29:54.307Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:30:04.198Z] [INFO] Incoming request: method=PUT path=/api/users/profileupdate ip=108.6.254.138 origin=none 
+[2026-02-26T21:30:04.306Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:30:04.708Z] [INFO] Incoming request: method=GET path=/api/users/current ip=108.6.254.138 origin=none 
+[2026-02-26T21:30:05.095Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141404220-profile-1772141403289.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:30:05.138Z] [INFO] Incoming request: method=GET path=/api/users/current ip=108.6.254.138 origin=none 
+[2026-02-26T21:30:05.141Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141404220-profile-1772141403289.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:30:59.629Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:08.937Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:18.941Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:19.334Z] [INFO] Incoming request: method=PUT path=/api/users/skills ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:19.658Z] [INFO] Incoming request: method=GET path=/api/users/current ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:28.941Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:38.940Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:48.949Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:57.631Z] [INFO] Incoming request: method=PUT path=/api/users/work-experience ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:57.951Z] [INFO] Incoming request: method=GET path=/api/users/current ip=108.6.254.138 origin=none 
+[2026-02-26T21:31:58.964Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:08.955Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:18.955Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:19.722Z] [INFO] Incoming request: method=PUT path=/api/users/work-experience ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:20.070Z] [INFO] Incoming request: method=GET path=/api/users/current ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:28.202Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a0ba87f14e443d155cd998 ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:28.206Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:28.208Z] [INFO] Incoming request: method=GET path=/api/reels ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:28.734Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a0ba87f14e443d155cd998 ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:28.737Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:28.739Z] [INFO] Incoming request: method=GET path=/api/reels ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:28.974Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:29.261Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a0ba87f14e443d155cd998 ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:29.264Z] [INFO] Incoming request: method=GET path=/api/reels ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:29.266Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:34.407Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:34.411Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:38.255Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:38.974Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:39.661Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:39.664Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:41.057Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141404220-profile-1772141403289.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:41.085Z] [INFO] Incoming request: method=GET path=/api/events/get-all-events ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:42.800Z] [INFO] Incoming request: method=GET path=/api/conversations/groups/popular ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:42.805Z] [INFO] Incoming request: method=GET path=/api/conversations/groups/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:42.809Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:42.813Z] [INFO] Incoming request: method=GET path=/api/users/search ip=108.6.254.138 origin=none 
+[2026-02-26T21:32:42.816Z] [INFO] Incoming request: method=GET path=/api/users/search ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:09.713Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:10.250Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:10.253Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:16.390Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:16.393Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:18.259Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:25.129Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:25.132Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:28.286Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:38.311Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:48.308Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:33:58.313Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:34:08.331Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:34:18.471Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:34:28.477Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:34:38.598Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:34:48.645Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:34:58.765Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:35:08.658Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:35:18.731Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:35:28.736Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:35:38.740Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:35:48.752Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:35:58.760Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:08.757Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:18.748Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:28.748Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:32.451Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:32.454Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:37.788Z] [INFO] Incoming request: method=GET path=/api/users/current ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:38.396Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:39.047Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a0ba87f14e443d155cd998 ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:39.050Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:39.645Z] [INFO] Incoming request: method=GET path=/api/reels ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:40.297Z] [INFO] Incoming request: method=POST path=/api/posts/create ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:40.798Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a0ba87f14e443d155cd998 ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:40.802Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:40.807Z] [INFO] Incoming request: method=GET path=/api/reels ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:40.861Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:41.069Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/posts/1772141800318-edited_1772141792209.png ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:41.173Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141404220-profile-1772141403289.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:41.174Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/posts/1772141800318-edited_1772141792209.png ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:47.673Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/posts/1772141800318-edited_1772141792209.png ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:48.779Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:51.350Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/posts/1772141800318-edited_1772141792209.png ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:56.838Z] [INFO] Incoming request: method=GET path=/api/posts/user/69a0ba87f14e443d155cd998 ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:56.844Z] [INFO] Incoming request: method=GET path=/api/conversations/get-user-conversations ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:56.850Z] [INFO] Incoming request: method=GET path=/api/reels ip=108.6.254.138 origin=none 
+[2026-02-26T21:36:58.785Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:00.831Z] [INFO] Incoming request: method=GET path=/api/events/get-all-events ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:02.976Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:02.980Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:07.025Z] [INFO] Incoming request: method=GET path=/api/posts/69a0bce8f14e443d155cdb25/comments ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:07.904Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:08.781Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:13.927Z] [INFO] Incoming request: method=POST path=/api/posts/69a0bce8f14e443d155cdb25/comments ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:14.256Z] [INFO] Incoming request: method=GET path=/api/posts/69a0bce8f14e443d155cdb25/comments ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:14.580Z] [INFO] Incoming request: method=GET path=/uploads/users/69a0ba87f14e443d155cd998/2026/02/27/avatar/1772141404220-profile-1772141403289.jpg ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:14.583Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:14.586Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:18.797Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:28.818Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:31.860Z] [INFO] Incoming request: method=GET path=/api/events/get-all-events ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:32.944Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:32.948Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:36.342Z] [INFO] Incoming request: method=GET path=/api/notifications ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:37.686Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:37.689Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:38.801Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:45.738Z] [INFO] Incoming request: method=GET path=/api/stories ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:45.741Z] [INFO] Incoming request: method=GET path=/api/feed/recommended ip=108.6.254.138 origin=none 
+[2026-02-26T21:37:48.813Z] [INFO] Incoming request: method=GET path=/api/feed/feed/latest ip=108.6.254.138 origin=none 
+[2026-02-26T23:29:28.642Z] [INFO] Incoming request: method=GET path=/ ip=157.143.20.242 origin=none 
+[2026-02-26T23:29:28.825Z] [INFO] Incoming request: method=GET path=/robots.txt ip=157.143.20.242 origin=none 
+[2026-02-26T23:29:29.010Z] [INFO] Incoming request: method=GET path=/js/twint_ch.js ip=157.143.20.242 origin=none 
+[2026-02-26T23:29:29.195Z] [INFO] Incoming request: method=GET path=/js/lkk_ch.js ip=157.143.20.242 origin=none 
+[2026-02-26T23:29:29.376Z] [INFO] Incoming request: method=GET path=/css/support_parent.css ip=157.143.20.242 origin=none 
